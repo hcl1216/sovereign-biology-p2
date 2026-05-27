@@ -103,9 +103,6 @@ P2 builds on P1's variant embedding computation. The P1 pipeline must be run fir
 
 ## Citation
 
-If you use this code, please cite:
-
-> Directional network propagation of protein language model embeddings reveals individual-specific pathway vulnerabilities. (2026)
 
 ## License
 
