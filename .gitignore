@@ -1,0 +1,41 @@
+# Data files (too large for git)
+data/
+*.pkl
+*.npy
+*.npz
+*.vcf.gz
+*.vcf
+*.h5
+*.gpickle
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.pth
